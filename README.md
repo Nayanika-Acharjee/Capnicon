@@ -1,4 +1,4 @@
-# 🚀 Capnicon — AI-Powered Project Workspace
+# 🚀 Capnicon : AI-Powered Project Workspace
 
 ### Plan. Collaborate. Build. With AI.
 
@@ -138,5 +138,5 @@ The goal is to make software development and collaborative project execution mor
 
 Developed as a full-stack MERN application with integrated AI capabilities.
 
-**Capnicon — Where projects meet intelligence.** 🚀
+**Capnicon - Where projects meet intelligence.** 🚀
 
