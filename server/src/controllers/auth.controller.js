@@ -5,7 +5,7 @@ import passwordService from "../services/password.service.js";
 import emailVerificationService from "../services/emailVerification.service.js";
 import jwt from "jsonwebtoken";
 import ApiError from "../utils/ApiError.js";
-import User from "../models/User.js";
+import User from "../models/user.js";
 //register
 const register = asyncHandler(async (req, res) => {
     const user = await authService.register(req.body);
