@@ -1,5 +1,5 @@
 import crypto from "crypto";
-import User from "../models/User.js";
+import User from "../models/user.js";
 import ApiError from "../utils/ApiError.js";
 import sendEmail from "../utils/sendEmail.js";
 
