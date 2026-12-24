@@ -1,4 +1,4 @@
-import Workspace from "../models/Workspace.js";
+import Workspace from "../models/workspace.js";
 import ApiError from "../utils/ApiError.js";
 import WorkspaceMember from "../models/workspaceMember.model.js";
 import activityLogService from "./activityLog.service.js";
